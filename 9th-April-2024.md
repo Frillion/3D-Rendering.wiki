@@ -1,0 +1,2 @@
+Today I started reading the book [OpenGL Superbible](https://www.amazon.com/OpenGL-Superbible-Comprehensive-Tutorial-Reference/dp/0672337479/khongrou-20)
+as recommended on the documentation page of [OpenGL](https://www.opengl.org/Documentation/Specs.html) and finished chapter 1.
