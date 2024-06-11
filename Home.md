@@ -5,8 +5,8 @@ here I will document the process to keep myself consistent and to look at what I
   Dates
 </summary>
   <ul>
-    <li><a href="https://github.com/Frillion/3D-Rendering/wiki/9th-June-2024"> 9th June 2024 </a></li>
-    <li><a href="https://github.com/Frillion/3D-Rendering/wiki/10th-June-2024"> 10th June 2024 </a></li>
+    <li><h3><a href="https://github.com/Frillion/3D-Rendering/wiki/9th-June-2024"> 9th June 2024 </a></h3></li>
+    <li><h3><a href="https://github.com/Frillion/3D-Rendering/wiki/10th-June-2024"> 10th June 2024 </a></h3></li>
     <li><h3><a href="https://github.com/Frillion/3D-Rendering/wiki/11th-June-2024"> 11th June 2024 </a></h3></li>
   </ul>
 </details>
