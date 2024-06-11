@@ -6,5 +6,6 @@
   <ul>
     <li><h3><a href="https://github.com/Frillion/3D-Rendering/wiki/9th-June-2024"> 9th June 2024 </a></h3></li><br>
     <li><h3><a href="https://github.com/Frillion/3D-Rendering/wiki/10th-June-2024"> 10th June 2024 </a></h3></li>
+    <li><h3><a href="https://github.com/Frillion/3D-Rendering/wiki/11th-June-2024"> 11th June 2024 </a></h3></li>
   </ul>
 </details>
