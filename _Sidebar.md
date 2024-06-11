@@ -1,4 +1,4 @@
-[HOME](https://github.com/Frillion/3D-Rendering/wiki)
+# [HOME](https://github.com/Frillion/3D-Rendering/wiki)
 <details>
 <summary>
   Dates
