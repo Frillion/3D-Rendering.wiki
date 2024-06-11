@@ -1,7 +1,7 @@
 # [HOME](https://github.com/Frillion/3D-Rendering/wiki)
 <details>
 <summary>
- ## Dates
+ <h2> Dates </h2>
 </summary>
   <ul>
     <li><a href="https://github.com/Frillion/3D-Rendering/wiki/9th-June-2024"> 9th June 2024 </a></li><br>
