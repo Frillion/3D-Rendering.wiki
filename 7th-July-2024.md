@@ -1,0 +1,1 @@
+Today after a long break(a trip to Tenerife) I wrote a function, following the [video series](https://www.youtube.com/watch?v=2pv0Fbo-7ms&list=PLlrATfBNZ98foTJPJ_Ev03o2oq3-GGOS2&index=8) mentioned previously, that parses shader files, using c++'s file API, into two strings, one for a vertex shader and another for a fragment shader returned as a struct.
