@@ -3,3 +3,4 @@ Also learned a little about C++ definitions/macros which allow for short redefin
 The main thing today however where index buffers and uniform variables.<br>
 Index buffers allow us to save on video memory space by removing duplicate vertexes from the data we send to the GPU and instead just tell the GPU in what order to draw the vertices that we already sent to it, in code they work very similarly to vertex buffers they just use GL_ELEMENT_ARRAY_BUFFER instead of GL_ARRAY_BUFFER as the parameter to glBindBuffer() and glBufferData().<br>
 Uniform variables are variables manipulated by the CPU and then sent to the shader on the GPU side every single frame, with this I animated the color of the new square that I drew with the index buffers.
+![progress gif](https://github.com/Frillion/3D-Rendering/blob/main/9th-july-2024.gif)
